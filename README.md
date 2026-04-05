@@ -6,6 +6,12 @@ A lightweight anti-money-laundering (AML) investigation prototype built with:
 - **Streamlit** for the analyst UI
 - **Mock service adapters** for behavioral, network, and adverse-media risk signals
 
+## 🗺️ System Architecture
+
+![AML Agent System Architecture](docs/aml-agent-architecture.png)
+
+> Save the architecture image as `docs/aml-agent-architecture.png` to render it in this README.
+
 ## 🚀 Quick Navigation
 
 - [✨ Features](#-features)
