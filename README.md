@@ -8,9 +8,7 @@ A lightweight anti-money-laundering (AML) investigation prototype built with:
 
 ## 🗺️ System Architecture
 
-![AML Agent System Architecture](docs/aml-agent-architecture.png)
-
-> Save the architecture image as `docs/aml-agent-architecture.png` to render it in this README.
+![AML Agent System Architecture](docs/AML Multi Agent Architecture.jpg-DF.gif)
 
 ## 🚀 Quick Navigation
 
